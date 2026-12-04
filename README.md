@@ -107,14 +107,11 @@ Codex + iMessage in one command: the companion repo
 [Edison-Watch/codex-imessage](https://github.com/Edison-Watch/codex-imessage)
 wires Codex to iMessage through the gateway with a single install step.
 
-## Agent skills
+## Agent skill
 
-The [`skills/`](skills/) directory ships two [Agent Skills](https://skills.sh):
-
-- `sealgate-gateway` tells an agent to reach email, Slack, GitHub, CRMs,
-  messaging apps and other integrations only through the `sealgate` MCP server.
-- `govern-agent-data-access` covers this package's `list_mcp_servers` and
-  `get_session_status` tools.
+The [`sealgate-gateway`](skills/sealgate-gateway/SKILL.md) skill tells an agent
+to reach email, Slack, GitHub, CRMs, messaging apps and other integrations only
+through the `sealgate` MCP server. Install it from [skills.sh](https://skills.sh):
 
 ```bash
 npx skills add Edison-Watch/sealgate-mcp --skill sealgate-gateway
