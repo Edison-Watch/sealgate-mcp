@@ -1,5 +1,5 @@
 ---
-name: sealgate
+name: govern-agent-data-access
 description: Govern how AI agents access data through your organisation's Sealgate gateway. Use when you need to list governed MCP servers, review agent session and audit status, or check whether a tool call is allowed by policy.
 ---
 

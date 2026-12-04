@@ -48,7 +48,7 @@ make fmt                    # Auto-fix formatting with Biome
 Registry and discovery manifests live at the repo root and are the reason this
 repo is public: `server.json` (official MCP registry), `smithery.yaml`
 (Smithery), `mcp.json` (Agent Plugins), `.well-known/mcp/server-card.json`, and
-the `skills/` skill.
+the `skills/` skills.
 
 ## Code Style
 
@@ -86,5 +86,5 @@ This repo is dual-tool (Claude Code + Codex CLI). Shared skills live under
 subagents are authored in `.claude/agents/<name>.md` and `.codex/agents/*.toml`
 is generated. After any change under those directories, run
 `make sync-agent-config` (the prek `--check` hook blocks drifted commits). The
-top-level `skills/` directory is the separate skills.sh distribution skill and is
-not part of that sync.
+top-level `skills/` directory holds the separate skills.sh distribution skills
+and is not part of that sync.
